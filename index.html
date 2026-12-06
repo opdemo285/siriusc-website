@@ -159,8 +159,8 @@ radial-gradient(45% 55% at 15% 25%,#1f3fd114,transparent 70%),radial-gradient(40
 <div class="head"><h2><span class="kick">What we do</span>Four disciplines, <em>one coordinated team</em></h2><p class="lede">Most projects stall in the hand-offs between designer, software, contractor and trades. We run all four, so decisions, drawings and data stay in one place.</p></div>
 <div class="cards">
 <article class="card" id="software-card"><img src="https://images.unsplash.com/photo-1778074762022-c33cc42f79ae?auto=format&fit=crop&q=72&w=1000" srcset="https://images.unsplash.com/photo-1778074762022-c33cc42f79ae?auto=format&fit=crop&q=72&w=600 600w, https://images.unsplash.com/photo-1778074762022-c33cc42f79ae?auto=format&fit=crop&q=72&w=1000 1000w, https://images.unsplash.com/photo-1778074762022-c33cc42f79ae?auto=format&fit=crop&q=72&w=1600 1600w" sizes="(max-width:760px) 100vw, 50vw" alt="Two site supervisors in hard hats reviewing plans on a tablet" width="900" height="600" loading="lazy"><div class="ic" style="background:#1f3fd114;color:var(--blue)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 9l2 2-2 2M12 13h4"/></svg></div>
-<h3>Construction software</h3><p>Official distributor of software built for the construction industry, with licensing, setup and training handled by people who build.</p>
-<ul><li>Licensing and renewals</li><li>Implementation and data migration</li><li>Team training and onboarding</li><li>Ongoing support</li></ul><a class="more" href="#software">Software solutions →</a></article>
+<h3>Construction software</h3><p>Official distributor of ScanNLog and DoorInfo, with supply, setup and training included.</p>
+<ul><li>ScanNLog proof-of-work logging</li><li>DoorInfo door records</li><li>Setup and onboarding</li><li>Ongoing support</li></ul><a class="more" href="#software">See the software →</a></article>
 <article class="card" id="design"><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=72&w=1000" srcset="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=72&w=600 600w, https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=72&w=1000 1000w, https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=72&w=1600 1600w" sizes="(max-width:760px) 100vw, 50vw" alt="Architect drafting construction drawings by hand" width="900" height="600" loading="lazy"><div class="ic" style="background:#0b164012;color:var(--navy)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6M3 12h3"/></svg></div>
 <h3>Drawings and consultancy</h3><p>Architectural drawings and construction consulting that turn an idea into a permit-ready, buildable set.</p>
 <ul><li>Architectural and permit drawings</li><li>Renovation and fit-out layouts</li><li>Feasibility and scope reviews</li><li>Cost estimating and as-builts</li></ul><a class="more" href="#contact">Book a consultation →</a></article>
@@ -197,35 +197,24 @@ radial-gradient(45% 55% at 15% 25%,#1f3fd114,transparent 70%),radial-gradient(40
 .soft{background:var(--navy);color:#d8deef;position:relative;overflow:hidden;scroll-margin-top:70px}
 .soft::before{content:"";position:absolute;inset:-40% -10% auto auto;width:720px;height:720px;background:radial-gradient(closest-side,#1f3fd14d,transparent);pointer-events:none}
 .soft h2,.soft h3{color:#fff}
-.sgrid{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:start}
+.sgrid{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center}
 .soft .lede{color:#aab4cf;margin-top:18px}
-.cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.cat{background:#ffffff0d;border:1px solid #ffffff1f;border-radius:18px;padding:20px}
-.cat h3{font-size:18px;margin-bottom:6px}.cat p{font-size:15px;color:#aab4cf}
-.steps{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-.steps span{border:1px solid #ffffff33;border-radius:999px;padding:9px 16px;font-weight:600;font-size:14px;color:#fff}
-.steps span:not(:last-child)::after{content:"→";margin-left:12px;color:var(--orange)}
-.partners{position:relative;margin-top:44px;border-top:1px solid #ffffff22;padding-top:26px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px}
-.partners b{color:#fff;margin-right:8px}
-.slot{border:1px dashed #ffffff40;border-radius:12px;padding:10px 22px;color:#8e99b8;font-size:14px}
+.prods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.prod{display:flex;flex-direction:column;gap:10px;background:#ffffff0d;border:1px solid #ffffff22;border-radius:20px;padding:24px;text-decoration:none;color:#aab4cf;transition:background .2s,border-color .2s}
+.prod:hover{background:#ffffff16;border-color:var(--orange)}
+.prod h3{font-size:22px}.prod p{font-size:15px}
+.prod span{margin-top:auto;padding-top:6px;font-weight:700;color:var(--orange)}
+@media(max-width:560px){.prods{grid-template-columns:1fr}}
 @media(max-width:900px){.sgrid{grid-template-columns:1fr}}
-@media(max-width:560px){.cats{grid-template-columns:1fr}}
 </style>
 <section class="band soft" id="software"><div class="wrap">
 <div class="sgrid">
-<div><h2><span class="kick">Official software distributor</span>Software that runs the jobsite, <em>sold and supported by builders</em></h2>
-<p class="lede">As an official distributor, we don't just sell licences. We configure the platform around how your team estimates, plans and builds, migrate your data, and train your people until it sticks.</p>
-<div class="steps"><span>Assess</span><span>Configure</span><span>Train</span><span>Support</span></div>
-<p style="margin-top:28px"><a class="btn pri" href="#contact">Book a software demo</a></p></div>
-<div class="cats">
-<div class="cat"><h3>Estimating and takeoff</h3><p>Faster, more accurate quantities and bids from digital drawings.</p></div>
-<div class="cat"><h3>Project management</h3><p>RFIs, submittals, change orders and budgets in one shared record.</p></div>
-<div class="cat"><h3>BIM and CAD</h3><p>Design, model and coordinate drawings across every discipline.</p></div>
-<div class="cat"><h3>Field and documents</h3><p>Daily logs, inspections, photos and current drawings on every device.</p></div>
-<div class="cat"><h3>Scheduling</h3><p>Plan sequences, track progress and spot delays before they cost you.</p></div>
-<div class="cat"><h3>Security and access</h3><p>Site and building systems for cameras, access control and visitor management.</p></div>
+<div><h2><span class="kick">Official software distributor</span>Software we <em>represent</em></h2>
+<p class="lede">We supply, set up and support two platforms built for building owners, property managers and contractors.</p></div>
+<div class="prods">
+<a class="prod" href="https://scannlog.com" target="_blank" rel="noopener"><h3>ScanNLog</h3><p>QR proof of work for any site or asset. Workers scan a code to log who came, when, where and whether the job was done, with photos.</p><span>scannlog.com →</span></a>
+<a class="prod" href="https://doorinfo.ca" target="_blank" rel="noopener"><h3>DoorInfo</h3><p>A permanent digital record for every door in a building. Technicians scan a QR tag to see its history and log inspections, repairs and photos.</p><span>doorinfo.ca →</span></a>
 </div></div>
-<div class="partners"><b>Authorized distributor for</b><span class="slot">Partner logo</span><span class="slot">Partner logo</span><span class="slot">Partner logo</span><span class="slot">Partner logo</span></div>
 </div></section>
 
 <style>
