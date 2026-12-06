@@ -6,30 +6,32 @@
 <title>Sirius Consulting</title>
 <meta name="description" content="Sirius Consulting — construction software distribution, architectural drawings and consultancy, general contracting and skilled trade contracting. Based in Thornhill, Ontario.">
 <link rel="icon" href="sirius-mark.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://images.unsplash.com"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE: confident, precise, project-ready — a firm that can draw it, license it and build it.
    IDEA: the logo's orbit — one ring that ties software, design, contracting and trades around every project.
    PICTURE: a blueprint elevation of a building under construction, circled by the Sirius orbit with the four divisions pinned on it.
-   COLOUR and TYPE: brand navy #0a0a5c, violet #5b1cf0, electric blue #2b2bff, cyan #1fc8e6, orange #ff6a1a on white; Chakra Petch (echoes the squared wordmark) + Manrope.
+   COLOUR and TYPE: deep navy #0b1640 and royal blue #1f3fd1 from the logo lead, orange #f26a1b as the single accent, cool grey #f3f5f9 bands; Fraunces serif for headlines (italic for emphasis), Plus Jakarta Sans 400-800 for everything else + Manrope.
    LAYOUT: centred headline over a full-width panorama, then division cards, a navy software band, process orbit, sectors, contact, footer. */
-:root{color-scheme:light;--navy:#0a0a5c;--violet:#5b1cf0;--blue:#2b2bff;--cyan:#1fc8e6;--orange:#ff6a1a;--ink:#14143a;--mute:#55577a;--line:#e3e2f2;--soft:#f5f4ff;--bg:#fff}
+:root{color-scheme:light;--navy:#0b1640;--violet:#1f3fd1;--blue:#1f3fd1;--cyan:#1fb6d6;--orange:#f26a1b;--ink:#141a33;--mute:#535a73;--line:#e2e6ee;--soft:#f3f5f9;--bg:#fff}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Chakra Petch",Manrope,sans-serif;color:var(--navy);line-height:1.08;text-wrap:balance;margin:0}
-h2{font-size:clamp(30px,4vw,46px)}h3{font-size:21px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{letter-spacing:-.015em;font-family:Fraunces,Georgia,serif;font-weight:600;color:var(--navy);line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,46px)}h3{font-family:"Plus Jakarta Sans",sans-serif;font-weight:700;letter-spacing:-.01em;font-size:20px}
+em{font-style:italic;font-weight:500}
+.kick{display:block;font:600 14px/1.2 "Plus Jakarta Sans",sans-serif;color:var(--orange);margin-bottom:14px;letter-spacing:.01em}
 p{margin:0}a{color:inherit}
 .wrap{max-width:1240px;margin:0 auto}
 .band{padding:clamp(56px,7vw,104px) max(5vw,18px)}
 .lede{font-size:17px;color:var(--mute);max-width:62ch}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .2s,box-shadow .2s;cursor:pointer;font-size:16px;font-family:inherit}
-.btn.pri{background:linear-gradient(100deg,var(--violet),var(--blue));color:#fff;box-shadow:0 10px 28px -10px #2b2bff99}
-.btn.pri:hover{transform:translateY(-2px);box-shadow:0 14px 32px -10px #2b2bffbb}
+.btn.pri{background:var(--blue);color:#fff;box-shadow:0 10px 24px -12px #1f3fd1aa}
+.btn.pri:hover{background:#1832ad;transform:translateY(-2px)}
 .btn.sec{border-color:var(--navy);color:var(--navy);background:#fff}
 .btn.sec:hover{background:var(--soft)}
-:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -40,11 +42,11 @@ p{margin:0}a{color:inherit}
 .nav{display:flex;align-items:center;gap:24px;padding:10px max(5vw,18px);max-width:1340px;margin:0 auto}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
 .brand img{height:50px;width:auto}
-.brand b{display:block;font:700 25px/1 "Chakra Petch",sans-serif;color:var(--navy);letter-spacing:.02em}
-.brand small{display:block;font:700 10.5px/1 Manrope,sans-serif;color:var(--violet);letter-spacing:.42em;margin-top:5px}
+.brand b{display:block;font:800 24px/1 "Plus Jakarta Sans",sans-serif;color:var(--navy);letter-spacing:.02em}
+.brand small{display:block;font:700 10.5px/1 "Plus Jakarta Sans",sans-serif;color:var(--violet);letter-spacing:.42em;margin-top:5px}
 .links{display:flex;gap:26px;list-style:none;margin:0;padding:0}
 .links a{text-decoration:none;font-weight:600;color:var(--ink);font-size:15px;padding:10px 0}
-.links a:hover{color:var(--violet)}
+.links a:hover{color:var(--blue)}
 .menu{display:none;width:46px;height:46px;border:1px solid var(--line);border-radius:12px;background:#fff;cursor:pointer}
 .menu span{display:block;width:20px;height:2px;background:var(--navy);margin:4px auto}
 @media(max-width:980px){.links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--line);padding:8px max(5vw,18px) 18px}
@@ -54,7 +56,7 @@ p{margin:0}a{color:inherit}
 <nav class="nav" aria-label="Main">
 <a class="brand" href="#home"><img src="sirius-mark.png" alt="" width="40" height="50"><span><b>SIRIUS</b><small>CONSULTING</small></span></a>
 <ul class="links" id="links">
-<li><a href="#services">Services</a></li><li><a href="#software">Software</a></li><li><a href="#design">Design</a></li><li><a href="#contracting">Contracting</a></li><li><a href="#process">Process</a></li><li><a href="#contact">Contact</a></li>
+<li><a href="#services">Services</a></li><li><a href="#work">Our work</a></li><li><a href="#software">Software</a></li><li><a href="#design">Design</a></li><li><a href="#contracting">Contracting</a></li><li><a href="#process">Process</a></li><li><a href="#contact">Contact</a></li>
 </ul>
 <a class="btn pri" href="#contact">Request a consultation</a>
 <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="links"><span></span><span></span><span></span></button>
@@ -63,13 +65,13 @@ p{margin:0}a{color:inherit}
 
 <style>
 .hero{position:relative;padding:clamp(48px,6vw,88px) max(5vw,18px) 0;text-align:center;overflow:hidden;background:
-radial-gradient(40% 50% at 18% 30%,#b58cff33,transparent 70%),radial-gradient(40% 50% at 85% 25%,#1fc8e62e,transparent 70%),linear-gradient(#fff,#f7f6ff)}
+radial-gradient(45% 55% at 15% 25%,#1f3fd114,transparent 70%),radial-gradient(40% 50% at 88% 20%,#f26a1b12,transparent 70%),linear-gradient(#fff,#f3f5f9)}
 .hero h1{font-size:clamp(36px,5.6vw,66px);max-width:17ch;margin:0 auto}
 .hero .lede{margin:22px auto 0;text-align:center;font-size:18px}
 .cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:30px}
 .pano{position:relative;max-width:1240px;margin:44px auto 0;aspect-ratio:1240/470}
 .pano svg{position:absolute;inset:0;width:100%;height:100%}
-.pin{position:absolute;display:flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px 8px 9px;font-weight:700;font-size:14px;color:var(--navy);box-shadow:0 12px 28px -14px #0a0a5c66;white-space:nowrap;text-decoration:none;transform:translate(-50%,-50%)}
+.pin{position:absolute;display:flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px 8px 9px;font-weight:700;font-size:14px;color:var(--navy);box-shadow:0 12px 28px -14px #0b164066;white-space:nowrap;text-decoration:none;transform:translate(-50%,-50%)}
 .pin i{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;color:#fff;font-style:normal;font-size:13px}
 .orbit-run{stroke-dasharray:14 10;animation:run 30s linear infinite}
 @keyframes run{to{stroke-dashoffset:-480}}
@@ -77,119 +79,141 @@ radial-gradient(40% 50% at 18% 30%,#b58cff33,transparent 70%),radial-gradient(40
 .pano svg{position:relative;grid-column:1/-1;height:auto;aspect-ratio:1240/470}.pin{position:static;transform:none;justify-content:flex-start;white-space:normal;margin-bottom:6px}}
 </style>
 <section class="hero" id="home">
-<h1>From first drawing to final handover, one partner.</h1>
+<h1>From first drawing to final handover, <em>one partner.</em></h1>
 <p class="lede">Sirius Consulting brings construction software, architectural design, general contracting and skilled trades under one roof, so your project stays coordinated from concept to close-out.</p>
 <div class="cta"><a class="btn pri" href="#contact">Start your project</a><a class="btn sec" href="#services">Explore our services</a></div>
 <div class="pano">
 <svg viewBox="0 0 1240 470" role="img" aria-label="Blueprint elevation of a building under construction, circled by the Sirius orbit">
 <defs>
-<pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#2b2bff" stroke-opacity=".08"/></pattern>
-<linearGradient id="ob" x1="0" x2="1"><stop offset="0" stop-color="#1fc8e6"/><stop offset=".5" stop-color="#2b2bff"/><stop offset="1" stop-color="#ff6a1a"/></linearGradient>
-<linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9d4ff"/><stop offset="1" stop-color="#eef1ff"/></linearGradient>
-<linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0a0a5c"/><stop offset="1" stop-color="#23238f"/></linearGradient>
+<pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1f3fd1" stroke-opacity=".07"/></pattern>
+<linearGradient id="ob" x1="0" x2="1"><stop offset="0" stop-color="#1f3fd1"/><stop offset=".6" stop-color="#1f3fd1"/><stop offset="1" stop-color="#f26a1b"/></linearGradient>
+<linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe3f5"/><stop offset="1" stop-color="#f1f6fb"/></linearGradient>
+<linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0b1640"/><stop offset="1" stop-color="#1c2b66"/></linearGradient>
 </defs>
 <rect x="150" y="20" width="940" height="430" rx="22" fill="#fff"/><rect x="150" y="20" width="940" height="430" rx="22" fill="url(#g)" stroke="#e3e2f2"/>
 <!-- ground -->
-<path d="M180 400H1060" stroke="#0a0a5c" stroke-width="3"/><path d="M180 410H1060" stroke="#0a0a5c" stroke-opacity=".15" stroke-width="8"/>
+<path d="M180 400H1060" stroke="#0b1640" stroke-width="3"/><path d="M180 410H1060" stroke="#0b1640" stroke-opacity=".15" stroke-width="8"/>
 <!-- finished tower -->
 <rect x="430" y="110" width="210" height="290" fill="url(#sh)"/>
-<rect x="640" y="110" width="40" height="290" fill="#06063d"/>
+<rect x="640" y="110" width="40" height="290" fill="#070e2b"/>
 <g fill="url(#gl)"><rect x="446" y="128" width="40" height="30"/><rect x="496" y="128" width="40" height="30"/><rect x="546" y="128" width="40" height="30"/><rect x="596" y="128" width="30" height="30"/></g>
 <g id="rows" fill="url(#gl)" opacity=".92">
 <rect x="446" y="176" width="40" height="30"/><rect x="496" y="176" width="40" height="30"/><rect x="546" y="176" width="40" height="30"/><rect x="596" y="176" width="30" height="30"/>
 <rect x="446" y="224" width="40" height="30"/><rect x="496" y="224" width="40" height="30"/><rect x="546" y="224" width="40" height="30"/><rect x="596" y="224" width="30" height="30"/>
 <rect x="446" y="272" width="40" height="30"/><rect x="496" y="272" width="40" height="30"/><rect x="546" y="272" width="40" height="30"/><rect x="596" y="272" width="30" height="30"/>
 </g>
-<rect x="500" y="330" width="70" height="70" fill="#1fc8e6" opacity=".85"/><path d="M535 330V400" stroke="#0a0a5c" stroke-width="3"/>
+<rect x="500" y="330" width="70" height="70" fill="#1fb6d6" opacity=".9"/><path d="M535 330V400" stroke="#0b1640" stroke-width="3"/>
 <path d="M430 110H680" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
 <!-- frame under construction -->
-<g stroke="#2b2bff" stroke-width="3" fill="none">
+<g stroke="#1f3fd1" stroke-width="3" fill="none">
 <path d="M700 400V190M760 400V190M820 400V190M880 400V250"/>
 <path d="M700 190H820M700 250H880M700 310H880M700 360H880"/>
 <path d="M700 250L760 190M760 250L820 190M700 310L760 250M820 310L880 250M760 360L820 310" stroke-opacity=".45"/>
 </g>
 <!-- crane -->
-<g stroke="#ff6a1a" stroke-width="4" fill="none" stroke-linejoin="round">
+<g stroke="#f26a1b" stroke-width="4" fill="none" stroke-linejoin="round">
 <path d="M940 400V80"/><path d="M928 400V80"/><path d="M928 80H1060M928 80H850"/><path d="M934 60L1060 80M934 60L850 80M934 60V80"/>
 <path d="M1010 80V170"/>
 </g>
-<rect x="996" y="170" width="28" height="18" fill="#ff6a1a"/>
+<rect x="996" y="170" width="28" height="18" fill="#f26a1b"/>
 <!-- low wing -->
-<rect x="250" y="250" width="160" height="150" fill="#5b1cf0" opacity=".14" stroke="#5b1cf0" stroke-width="2"/>
-<g stroke="#5b1cf0" stroke-width="2" stroke-dasharray="6 6" fill="none"><path d="M250 250L330 200L410 250"/></g>
-<g fill="#5b1cf0" opacity=".5"><rect x="272" y="280" width="36" height="40"/><rect x="352" y="280" width="36" height="40"/></g>
+<rect x="250" y="250" width="160" height="150" fill="#8a94b0" opacity=".16" stroke="#5a6688" stroke-width="2"/>
+<g stroke="#5a6688" stroke-width="2" stroke-dasharray="6 6" fill="none"><path d="M250 250L330 200L410 250"/></g>
+<g fill="#5a6688" opacity=".45"><rect x="272" y="280" width="36" height="40"/><rect x="352" y="280" width="36" height="40"/></g>
 <!-- dimension lines -->
-<g stroke="#0a0a5c" stroke-opacity=".55" stroke-width="1.5"><path d="M430 430H680M430 424V436M680 424V436"/><path d="M400 110V400M394 110H406M394 400H406" transform="translate(-180 0)"/></g>
-<text x="555" y="447" font-family="Manrope" font-size="13" fill="#0a0a5c" text-anchor="middle" opacity=".7">elevation, north</text>
+<g stroke="#0b1640" stroke-opacity=".55" stroke-width="1.5"><path d="M430 430H680M430 424V436M680 424V436"/><path d="M400 110V400M394 110H406M394 400H406" transform="translate(-180 0)"/></g>
+<text x="555" y="447" font-family="Manrope" font-size="13" fill="#0b1640" text-anchor="middle" opacity=".7">elevation, north</text>
 <!-- orbit -->
 <ellipse cx="620" cy="250" rx="590" ry="150" fill="none" stroke="url(#ob)" stroke-width="5" transform="rotate(-8 620 250)" class="orbit-run"/>
-<circle cx="620" cy="250" r="5" fill="#ff6a1a"/>
+<circle cx="620" cy="250" r="5" fill="#f26a1b"/>
 </svg>
 <a class="pin" href="#software" style="left:13%;top:30%"><i style="background:var(--blue)">S</i>Construction software</a>
-<a class="pin" href="#design" style="left:30%;top:88%"><i style="background:var(--violet)">D</i>Drawings and consultancy</a>
+<a class="pin" href="#design" style="left:30%;top:88%"><i style="background:var(--navy)">D</i>Drawings and consultancy</a>
 <a class="pin" href="#contracting" style="left:86%;top:12%"><i style="background:var(--orange)">G</i>General contracting</a>
-<a class="pin" href="#trades" style="left:84%;top:78%"><i style="background:#0fa8c4">T</i>Skilled trades</a>
+<a class="pin" href="#trades" style="left:84%;top:78%"><i style="background:#3d4a6b">T</i>Skilled trades</a>
 </div>
 </section>
 
 <style>
-.strip{background:var(--navy);color:#dfe0ff;padding:22px max(5vw,18px)}
+.strip{background:var(--navy);color:#d8deef;padding:22px max(5vw,18px)}
 .strip ul{list-style:none;margin:0 auto;padding:0;max-width:1240px;display:flex;flex-wrap:wrap;gap:12px 36px;justify-content:center;font-weight:600;font-size:15px}
-.strip li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--cyan);margin-right:10px;vertical-align:middle}
+.strip li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--orange);margin-right:10px;vertical-align:middle}
 </style>
 <div class="strip"><ul><li>Official software distributor</li><li>Architectural and permit drawings</li><li>General contractor</li><li>Skilled trade contractor</li><li>Based in Thornhill, Ontario</li></ul></div>
 
 <style>
 .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 60px;align-items:end;margin-bottom:44px}
 .cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
-.card{position:relative;background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px 24px 26px;display:flex;flex-direction:column;gap:14px;transition:transform .25s,box-shadow .25s;scroll-margin-top:90px}
-.card:hover{transform:translateY(-4px);box-shadow:0 24px 44px -26px #0a0a5c55}
-.ic{width:54px;height:54px;border-radius:16px;display:grid;place-items:center}
+.card{position:relative;background:#fff;border:1px solid var(--line);border-radius:22px;padding:0 24px 26px;overflow:hidden;display:flex;flex-direction:column;gap:14px;transition:transform .25s,box-shadow .25s;scroll-margin-top:90px}
+.card:hover{transform:translateY(-4px);box-shadow:0 24px 44px -26px #0b164055}
+.card>img{display:block;width:calc(100% + 48px);margin:0 -24px 4px;aspect-ratio:3/2;height:auto;object-fit:cover;background:var(--soft)}
+.ic{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;margin-top:-44px;position:relative;background:#fff!important;box-shadow:0 10px 22px -12px #0b164070}
 .ic svg{width:28px;height:28px}
 .card ul{margin:4px 0 0;padding:0;list-style:none;display:grid;gap:8px;font-size:15px;color:var(--mute)}
 .card li{padding-left:20px;position:relative}.card li::before{content:"";position:absolute;left:0;top:.62em;width:9px;height:2px;background:currentColor;opacity:.5}
-.card a.more{margin-top:auto;padding-top:8px;font-weight:700;color:var(--violet);text-decoration:none}
+.card a.more{margin-top:auto;padding-top:8px;font-weight:700;color:var(--blue);text-decoration:none}
 @media(max-width:1060px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.head{grid-template-columns:1fr}.cards{grid-template-columns:1fr}}
 </style>
 <section class="band" id="services"><div class="wrap">
-<div class="head"><h2>Four disciplines, one coordinated team</h2><p class="lede">Most projects stall in the hand-offs between designer, software, contractor and trades. We run all four, so decisions, drawings and data stay in one place.</p></div>
+<div class="head"><h2><span class="kick">What we do</span>Four disciplines, <em>one coordinated team</em></h2><p class="lede">Most projects stall in the hand-offs between designer, software, contractor and trades. We run all four, so decisions, drawings and data stay in one place.</p></div>
 <div class="cards">
-<article class="card" id="software-card"><div class="ic" style="background:#2b2bff18;color:var(--blue)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 9l2 2-2 2M12 13h4"/></svg></div>
+<article class="card" id="software-card"><img src="https://images.unsplash.com/photo-1778074762022-c33cc42f79ae?auto=format&fit=crop&q=72&w=1000" srcset="https://images.unsplash.com/photo-1778074762022-c33cc42f79ae?auto=format&fit=crop&q=72&w=600 600w, https://images.unsplash.com/photo-1778074762022-c33cc42f79ae?auto=format&fit=crop&q=72&w=1000 1000w, https://images.unsplash.com/photo-1778074762022-c33cc42f79ae?auto=format&fit=crop&q=72&w=1600 1600w" sizes="(max-width:760px) 100vw, 50vw" alt="Two site supervisors in hard hats reviewing plans on a tablet" width="900" height="600" loading="lazy"><div class="ic" style="background:#1f3fd114;color:var(--blue)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 9l2 2-2 2M12 13h4"/></svg></div>
 <h3>Construction software</h3><p>Official distributor of software built for the construction industry, with licensing, setup and training handled by people who build.</p>
 <ul><li>Licensing and renewals</li><li>Implementation and data migration</li><li>Team training and onboarding</li><li>Ongoing support</li></ul><a class="more" href="#software">Software solutions →</a></article>
-<article class="card" id="design"><div class="ic" style="background:#5b1cf018;color:var(--violet)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6M3 12h3"/></svg></div>
+<article class="card" id="design"><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=72&w=1000" srcset="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=72&w=600 600w, https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=72&w=1000 1000w, https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=72&w=1600 1600w" sizes="(max-width:760px) 100vw, 50vw" alt="Architect drafting construction drawings by hand" width="900" height="600" loading="lazy"><div class="ic" style="background:#0b164012;color:var(--navy)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6M3 12h3"/></svg></div>
 <h3>Drawings and consultancy</h3><p>Architectural drawings and construction consulting that turn an idea into a permit-ready, buildable set.</p>
 <ul><li>Architectural and permit drawings</li><li>Renovation and fit-out layouts</li><li>Feasibility and scope reviews</li><li>Cost estimating and as-builts</li></ul><a class="more" href="#contact">Book a consultation →</a></article>
-<article class="card" id="contracting"><div class="ic" style="background:#ff6a1a1c;color:var(--orange)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V9l8-5 8 5v11"/><path d="M2 20h20M9 20v-5h6v5M8 10h8"/></svg></div>
+<article class="card" id="contracting"><img src="https://images.unsplash.com/photo-1759044814269-f7ba07c97b5a?auto=format&fit=crop&q=72&w=1000" srcset="https://images.unsplash.com/photo-1759044814269-f7ba07c97b5a?auto=format&fit=crop&q=72&w=600 600w, https://images.unsplash.com/photo-1759044814269-f7ba07c97b5a?auto=format&fit=crop&q=72&w=1000 1000w, https://images.unsplash.com/photo-1759044814269-f7ba07c97b5a?auto=format&fit=crop&q=72&w=1600 1600w" sizes="(max-width:760px) 100vw, 50vw" alt="Tall building under construction with scaffolding and a crane" width="900" height="600" loading="lazy"><div class="ic" style="background:#f26a1b18;color:var(--orange)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V9l8-5 8 5v11"/><path d="M2 20h20M9 20v-5h6v5M8 10h8"/></svg></div>
 <h3>General contracting</h3><p>We take responsibility for the build: schedule, budget, site safety and every subcontractor on site.</p>
 <ul><li>Commercial and office fit-outs</li><li>Renovations and tenant improvements</li><li>Site supervision and scheduling</li><li>Subcontractor coordination</li></ul><a class="more" href="#process">How we deliver →</a></article>
-<article class="card" id="trades"><div class="ic" style="background:#1fc8e622;color:#0b93ad"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 6l4 4-9 9H5v-4z"/><path d="M13 7l2-2 4 4-2 2M3 21h18"/></svg></div>
+<article class="card" id="trades"><img src="https://images.unsplash.com/photo-1773430272653-375174373c4f?auto=format&fit=crop&q=72&w=1000" srcset="https://images.unsplash.com/photo-1773430272653-375174373c4f?auto=format&fit=crop&q=72&w=600 600w, https://images.unsplash.com/photo-1773430272653-375174373c4f?auto=format&fit=crop&q=72&w=1000 1000w, https://images.unsplash.com/photo-1773430272653-375174373c4f?auto=format&fit=crop&q=72&w=1600 1600w" sizes="(max-width:760px) 100vw, 50vw" alt="Carpenters framing a wooden floor on a job site" width="900" height="600" loading="lazy"><div class="ic" style="background:#3d4a6b14;color:#3d4a6b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 6l4 4-9 9H5v-4z"/><path d="M13 7l2-2 4 4-2 2M3 21h18"/></svg></div>
 <h3>Skilled trade contracting</h3><p>Our own crews and trusted trade partners deliver quality finishes and installations, on time.</p>
 <ul><li>Carpentry, framing and drywall</li><li>Painting, flooring and finishes</li><li>Doors and architectural hardware</li><li>Low-voltage and security systems</li></ul><a class="more" href="#contact">Request trade pricing →</a></article>
 </div></div></section>
 
+
 <style>
-.soft{background:var(--navy);color:#d9dbff;position:relative;overflow:hidden;scroll-margin-top:70px}
-.soft::before{content:"";position:absolute;inset:-40% -10% auto auto;width:720px;height:720px;background:radial-gradient(closest-side,#5b1cf055,transparent);pointer-events:none}
+.work{padding-top:0}
+.wgrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);grid-template-rows:repeat(2,minmax(0,1fr));gap:18px;height:clamp(420px,46vw,620px)}
+.tile{position:relative;margin:0;border-radius:22px;overflow:hidden;background:var(--soft)}
+.tile:first-child{grid-row:1/3}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.tile:hover img{transform:scale(1.04)}
+.tile figcaption{position:absolute;left:0;right:0;bottom:0;padding:48px 22px 18px;background:linear-gradient(transparent,#0b1640e0);color:#fff}
+.tile b{display:block;font:600 22px/1.15 Fraunces,serif}.tile span{font-size:14px;color:#d8deef}
+@media(max-width:760px){.wgrid{grid-template-columns:1fr;grid-template-rows:none;height:auto}.tile:first-child{grid-row:auto}.tile{aspect-ratio:4/3}}
+</style>
+<section class="band work" id="work"><div class="wrap">
+<div class="head"><h2><span class="kick">Work we deliver</span>Spaces built to <em>work hard</em></h2><p class="lede">From a single office floor to a multi-storey residential build, we plan, draw, license and build the kinds of projects Ontario businesses and owners rely on.</p></div>
+<div class="wgrid">
+<figure class="tile"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&q=72&w=1000" srcset="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&q=72&w=600 600w, https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&q=72&w=1000 1000w, https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&q=72&w=1600 1600w" sizes="(max-width:760px) 100vw, 50vw" alt="Modern office corridor with glass-walled meeting rooms" width="1200" height="900" loading="lazy"><figcaption><b>Office fit-outs</b><span>Layouts, glazing, finishes and low-voltage, delivered turnkey.</span></figcaption></figure>
+<figure class="tile"><img src="https://images.unsplash.com/photo-1508450859948-4e04fabaa4ea?auto=format&fit=crop&q=72&w=1000" srcset="https://images.unsplash.com/photo-1508450859948-4e04fabaa4ea?auto=format&fit=crop&q=72&w=600 600w, https://images.unsplash.com/photo-1508450859948-4e04fabaa4ea?auto=format&fit=crop&q=72&w=1000 1000w, https://images.unsplash.com/photo-1508450859948-4e04fabaa4ea?auto=format&fit=crop&q=72&w=1600 1600w" sizes="(max-width:760px) 100vw, 50vw" alt="Multi-storey residential building with steel framing under construction" width="900" height="600" loading="lazy"><figcaption><b>Multi-residential</b><span>Framing, trades and site coordination.</span></figcaption></figure>
+<figure class="tile"><img src="https://images.unsplash.com/photo-1758448500688-3ababa93fd67?auto=format&fit=crop&q=72&w=1000" srcset="https://images.unsplash.com/photo-1758448500688-3ababa93fd67?auto=format&fit=crop&q=72&w=600 600w, https://images.unsplash.com/photo-1758448500688-3ababa93fd67?auto=format&fit=crop&q=72&w=1000 1000w, https://images.unsplash.com/photo-1758448500688-3ababa93fd67?auto=format&fit=crop&q=72&w=1600 1600w" sizes="(max-width:760px) 100vw, 50vw" alt="Bright commercial lobby with stone reception desk and wood panelling" width="900" height="600" loading="lazy"><figcaption><b>Lobbies and commercial interiors</b><span>Finishes, millwork and access control.</span></figcaption></figure>
+</div>
+<p style="margin-top:14px;font-size:13px;color:var(--mute)">Photos are representative of the types of work we deliver.</p>
+</div></section>
+<style>
+.soft{background:var(--navy);color:#d8deef;position:relative;overflow:hidden;scroll-margin-top:70px}
+.soft::before{content:"";position:absolute;inset:-40% -10% auto auto;width:720px;height:720px;background:radial-gradient(closest-side,#1f3fd14d,transparent);pointer-events:none}
 .soft h2,.soft h3{color:#fff}
 .sgrid{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:start}
-.soft .lede{color:#b9bcf0;margin-top:18px}
+.soft .lede{color:#aab4cf;margin-top:18px}
 .cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .cat{background:#ffffff0d;border:1px solid #ffffff1f;border-radius:18px;padding:20px}
-.cat h3{font-size:18px;margin-bottom:6px}.cat p{font-size:15px;color:#b9bcf0}
+.cat h3{font-size:18px;margin-bottom:6px}.cat p{font-size:15px;color:#aab4cf}
 .steps{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
 .steps span{border:1px solid #ffffff33;border-radius:999px;padding:9px 16px;font-weight:600;font-size:14px;color:#fff}
-.steps span:not(:last-child)::after{content:"→";margin-left:12px;color:var(--cyan)}
+.steps span:not(:last-child)::after{content:"→";margin-left:12px;color:var(--orange)}
 .partners{position:relative;margin-top:44px;border-top:1px solid #ffffff22;padding-top:26px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px}
 .partners b{color:#fff;margin-right:8px}
-.slot{border:1px dashed #ffffff40;border-radius:12px;padding:10px 22px;color:#9ea2e0;font-size:14px}
+.slot{border:1px dashed #ffffff40;border-radius:12px;padding:10px 22px;color:#8e99b8;font-size:14px}
 @media(max-width:900px){.sgrid{grid-template-columns:1fr}}
 @media(max-width:560px){.cats{grid-template-columns:1fr}}
 </style>
 <section class="band soft" id="software"><div class="wrap">
 <div class="sgrid">
-<div><h2>Software that runs the jobsite, sold and supported by builders</h2>
+<div><h2><span class="kick">Official software distributor</span>Software that runs the jobsite, <em>sold and supported by builders</em></h2>
 <p class="lede">As an official distributor, we don't just sell licences. We configure the platform around how your team estimates, plans and builds, migrate your data, and train your people until it sticks.</p>
 <div class="steps"><span>Assess</span><span>Configure</span><span>Train</span><span>Support</span></div>
 <p style="margin-top:28px"><a class="btn pri" href="#contact">Book a software demo</a></p></div>
@@ -207,15 +231,15 @@ radial-gradient(40% 50% at 18% 30%,#b58cff33,transparent 70%),radial-gradient(40
 <style>
 .proc{background:var(--soft)}
 .path{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:44px}
-.path::before{content:"";position:absolute;left:6%;right:6%;top:31px;height:3px;background:linear-gradient(90deg,var(--cyan),var(--blue),var(--violet),var(--orange));border-radius:3px}
+.path::before{content:"";position:absolute;left:6%;right:6%;top:31px;height:3px;background:linear-gradient(90deg,var(--navy),var(--blue) 70%,var(--orange));border-radius:3px}
 .step{position:relative;text-align:center;padding:0 6px}
-.dot{width:64px;height:64px;border-radius:50%;margin:0 auto 18px;display:grid;place-items:center;background:#fff;border:3px solid var(--blue);font:700 15px "Chakra Petch";color:var(--navy);box-shadow:0 10px 24px -14px #2b2bff}
+.dot{width:64px;height:64px;border-radius:50%;margin:0 auto 18px;display:grid;place-items:center;background:#fff;border:3px solid var(--blue);font:600 15px/1 Fraunces,serif;color:var(--navy);box-shadow:0 10px 24px -14px #1f3fd1}
 .step h3{margin-bottom:8px}.step p{color:var(--mute);font-size:15px}
-@media(max-width:820px){.path{grid-template-columns:1fr;gap:26px}.path::before{left:31px;right:auto;top:10px;bottom:10px;width:3px;height:auto;background:linear-gradient(var(--cyan),var(--blue),var(--violet),var(--orange))}
+@media(max-width:820px){.path{grid-template-columns:1fr;gap:26px}.path::before{left:31px;right:auto;top:10px;bottom:10px;width:3px;height:auto;background:linear-gradient(var(--navy),var(--blue) 70%,var(--orange))}
 .step{display:grid;grid-template-columns:64px minmax(0,1fr);gap:4px 18px;text-align:left}.dot{grid-row:span 2;margin:0}}
 </style>
 <section class="band proc" id="process"><div class="wrap">
-<div class="head" style="margin-bottom:0"><h2>A clear path from concept to close-out</h2><p class="lede">One project lead stays with you the whole way, with the software, drawings and site reports shared in real time.</p></div>
+<div class="head" style="margin-bottom:0"><h2><span class="kick">How we work</span>A clear path from concept to <em>close-out</em></h2><p class="lede">One project lead stays with you the whole way, with the software, drawings and site reports shared in real time.</p></div>
 <div class="path">
 <div class="step"><div class="dot">Plan</div><h3>Discover</h3><p>Site visit, goals, budget and constraints. We define scope and recommend the right tools.</p></div>
 <div class="step"><div class="dot">Draw</div><h3>Design</h3><p>Architectural drawings, permit sets, estimates and a schedule you can hold us to.</p></div>
@@ -227,43 +251,44 @@ radial-gradient(40% 50% at 18% 30%,#b58cff33,transparent 70%),radial-gradient(40
 .sect{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center}
 .tags{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .tag{border:1px solid var(--line);border-radius:16px;padding:18px;font-weight:700;color:var(--navy);background:#fff;display:flex;gap:12px;align-items:center}
-.tag::before{content:"";flex:none;width:12px;height:12px;border-radius:4px;background:linear-gradient(135deg,var(--violet),var(--cyan));transform:rotate(45deg)}
+.tag::before{content:"";flex:none;width:12px;height:12px;border-radius:4px;background:var(--orange);transform:rotate(45deg)}
 .why{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 30px;margin-top:28px}
+.whyimg{margin:0 0 26px;border-radius:22px;overflow:hidden;aspect-ratio:16/8}.whyimg img{display:block;width:100%;height:100%;object-fit:cover}
 .why h3{font-size:18px;margin-bottom:4px}.why p{color:var(--mute);font-size:15px}
 @media(max-width:900px){.sect{grid-template-columns:1fr}}
 @media(max-width:560px){.tags,.why{grid-template-columns:1fr}}
 </style>
 <section class="band"><div class="wrap sect">
-<div><h2>Why clients choose Sirius</h2>
+<div><h2><span class="kick">Why Sirius</span>Why clients <em>choose us</em></h2>
 <div class="why">
 <div><h3>One point of contact</h3><p>Design, software, contracting and trades answer to the same team.</p></div>
 <div><h3>Digital from day one</h3><p>Every project runs on proper construction software, not scattered spreadsheets.</p></div>
 <div><h3>Transparent pricing</h3><p>Itemized quotes and change orders you can follow line by line.</p></div>
 <div><h3>Built to last</h3><p>We support the systems and spaces we deliver after handover.</p></div>
 </div></div>
-<div><p class="lede" style="margin-bottom:18px">Sectors we serve</p>
+<div><figure class="whyimg"><img src="https://images.unsplash.com/photo-1608303588026-884930af2559?auto=format&fit=crop&q=72&w=1000" srcset="https://images.unsplash.com/photo-1608303588026-884930af2559?auto=format&fit=crop&q=72&w=600 600w, https://images.unsplash.com/photo-1608303588026-884930af2559?auto=format&fit=crop&q=72&w=1000 1000w, https://images.unsplash.com/photo-1608303588026-884930af2559?auto=format&fit=crop&q=72&w=1600 1600w" sizes="(max-width:760px) 100vw, 50vw" alt="Hands marking up architectural drawings beside a calculator" width="1100" height="620" loading="lazy"></figure><p class="lede" style="margin-bottom:18px">Sectors we serve</p>
 <div class="tags"><div class="tag">Commercial and office</div><div class="tag">Institutional and government</div><div class="tag">Healthcare</div><div class="tag">Multi-residential</div><div class="tag">Industrial</div><div class="tag">Retail and hospitality</div></div></div>
 </div></section>
 
 <style>
-.contact{background:linear-gradient(135deg,#0a0a5c,#1d1590 60%,#3a17c9);color:#d9dbff}
+.contact{background:var(--navy);color:#d8deef}
 .contact h2{color:#fff}
 .cgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px}
 .info{display:grid;gap:18px;margin-top:30px}
-.info div{display:grid;gap:2px}.info small{color:#9ea2e0;font-size:13px}.info a,.info span{color:#fff;font-weight:700;font-size:17px;text-decoration:none;white-space:nowrap}
+.info div{display:grid;gap:2px}.info small{color:#8e99b8;font-size:13px}.info a,.info span{color:#fff;font-weight:700;font-size:17px;text-decoration:none;white-space:nowrap}
 form{background:#fff;color:var(--ink);border-radius:24px;padding:clamp(22px,3vw,36px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;box-shadow:0 30px 60px -30px #000a}
 label{display:grid;gap:6px;font-weight:600;font-size:14px;color:var(--navy)}
 .full{grid-column:1/-1}
-input,select,textarea{font:16px Manrope,sans-serif;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fbfbff;color:var(--ink);min-height:48px;width:100%}
-input:focus,select:focus,textarea:focus{border-color:var(--blue);outline:none;box-shadow:0 0 0 3px #2b2bff22}
+input,select,textarea{font:16px "Plus Jakarta Sans",sans-serif;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fbfbff;color:var(--ink);min-height:48px;width:100%}
+input:focus,select:focus,textarea:focus{border-color:var(--blue);outline:none;box-shadow:0 0 0 3px #1f3fd122}
 textarea{min-height:120px;resize:vertical}
 .ok{grid-column:1/-1;display:none;background:#eafaf3;border:1px solid #9fe0c4;color:#0d5c3f;border-radius:12px;padding:14px;font-weight:600}
 @media(max-width:900px){.cgrid{grid-template-columns:1fr}}
 @media(max-width:560px){form{grid-template-columns:1fr}}
 </style>
 <section class="band contact" id="contact"><div class="wrap cgrid">
-<div><h2>Let's talk about your project</h2>
-<p class="lede" style="color:#b9bcf0;margin-top:18px">Tell us what you're planning, whether it's a software rollout, a set of drawings or a full build, and our team will get back to you with next steps.</p>
+<div><h2><span class="kick">Get in touch</span>Let's talk about <em>your project</em></h2>
+<p class="lede" style="color:#aab4cf;margin-top:18px">Tell us what you're planning, whether it's a software rollout, a set of drawings or a full build, and our team will get back to you with next steps.</p>
 <div class="info">
 <div><small>Office</small><span style="white-space:normal">104 Mowatt Crt, Thornhill, ON L3T 6V8</span></div>
 <div><small>Phone</small><a href="tel:+15877164386">+1 587-716-4386</a></div>
@@ -285,9 +310,9 @@ textarea{min-height:120px;resize:vertical}
 footer{background:#fff;border-top:1px solid var(--line);padding:44px max(5vw,18px) 28px}
 .fgrid{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:30px;max-width:1240px;margin:0 auto}
 .fgrid img{width:210px;height:auto}
-.fgrid h4{margin:0 0 12px;font:700 15px "Chakra Petch";color:var(--navy)}
+.fgrid h4{margin:0 0 12px;font:700 15px "Plus Jakarta Sans",sans-serif;color:var(--navy)}
 .fgrid ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:15px;color:var(--mute)}
-.fgrid a{text-decoration:none}.fgrid a:hover{color:var(--violet)}
+.fgrid a{text-decoration:none}.fgrid a:hover{color:var(--blue)}
 .legal{max-width:1240px;margin:30px auto 0;padding-top:20px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;color:var(--mute);font-size:14px}
 @media(max-width:820px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.fgrid>div:first-child{grid-column:1/-1}}
 </style>
@@ -295,7 +320,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:44px max(5vw,18p
 <div class="fgrid">
 <div><img src="sirius-logo.png" alt="Sirius Consulting" width="210" height="133"><p style="color:var(--mute);font-size:15px;max-width:34ch;margin-top:10px">Construction software, design, general contracting and skilled trades, delivered as one team.</p></div>
 <div><h4>Services</h4><ul><li><a href="#software">Construction software</a></li><li><a href="#design">Drawings and consultancy</a></li><li><a href="#contracting">General contracting</a></li><li><a href="#trades">Skilled trades</a></li></ul></div>
-<div><h4>Company</h4><ul><li><a href="#process">Our process</a></li><li><a href="#contact">Request a quote</a></li></ul></div>
+<div><h4>Company</h4><ul><li><a href="#work">Our work</a></li><li><a href="#process">Our process</a></li><li><a href="#contact">Request a quote</a></li></ul></div>
 <div><h4>Contact</h4><ul><li>104 Mowatt Crt<br>Thornhill, ON L3T 6V8</li><li><a href="tel:+15877164386">+1 587-716-4386</a></li><li><a href="mailto:info@siriusc.com">info@siriusc.com</a></li></ul></div>
 </div>
 <div class="legal"><span>© <span id="yr">2026</span> Sirius Consulting. All rights reserved.</span><span>siriusc.ca</span></div>
