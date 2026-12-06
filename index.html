@@ -159,8 +159,8 @@ radial-gradient(45% 55% at 15% 25%,#1f3fd114,transparent 70%),radial-gradient(40
 <div class="head"><h2><span class="kick">What we do</span>Four disciplines, <em>one coordinated team</em></h2><p class="lede">Most projects stall in the hand-offs between designer, software, contractor and trades. We run all four, so decisions, drawings and data stay in one place.</p></div>
 <div class="cards">
 <article class="card" id="software-card"><img src="https://images.unsplash.com/photo-1778074762022-c33cc42f79ae?auto=format&fit=crop&q=72&w=1000" srcset="https://images.unsplash.com/photo-1778074762022-c33cc42f79ae?auto=format&fit=crop&q=72&w=600 600w, https://images.unsplash.com/photo-1778074762022-c33cc42f79ae?auto=format&fit=crop&q=72&w=1000 1000w, https://images.unsplash.com/photo-1778074762022-c33cc42f79ae?auto=format&fit=crop&q=72&w=1600 1600w" sizes="(max-width:760px) 100vw, 50vw" alt="Two site supervisors in hard hats reviewing plans on a tablet" width="900" height="600" loading="lazy"><div class="ic" style="background:#1f3fd114;color:var(--blue)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 9l2 2-2 2M12 13h4"/></svg></div>
-<h3>Construction software</h3><p>Official distributor of ScanNLog and DoorInfo, with supply, setup and training included.</p>
-<ul><li>ScanNLog proof-of-work logging</li><li>DoorInfo door records</li><li>Setup and onboarding</li><li>Ongoing support</li></ul><a class="more" href="#software">See the software →</a></article>
+<h3>Construction software</h3><p>Official distributor of ScanNLog and DoorInfo, plus setup and support for leading open-source construction tools.</p>
+<ul><li>ScanNLog and DoorInfo</li><li>Open-source CAD, BIM and scheduling</li><li>Setup and team training</li><li>Ongoing support</li></ul><a class="more" href="#software">See the software →</a></article>
 <article class="card" id="design"><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=72&w=1000" srcset="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=72&w=600 600w, https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=72&w=1000 1000w, https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=72&w=1600 1600w" sizes="(max-width:760px) 100vw, 50vw" alt="Architect drafting construction drawings by hand" width="900" height="600" loading="lazy"><div class="ic" style="background:#0b164012;color:var(--navy)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6M3 12h3"/></svg></div>
 <h3>Drawings and consultancy</h3><p>Architectural drawings and construction consulting that turn an idea into a permit-ready, buildable set.</p>
 <ul><li>Architectural and permit drawings</li><li>Renovation and fit-out layouts</li><li>Feasibility and scope reviews</li><li>Cost estimating and as-builts</li></ul><a class="more" href="#contact">Book a consultation →</a></article>
@@ -199,22 +199,25 @@ radial-gradient(45% 55% at 15% 25%,#1f3fd114,transparent 70%),radial-gradient(40
 .soft h2,.soft h3{color:#fff}
 .sgrid{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center}
 .soft .lede{color:#aab4cf;margin-top:18px}
-.prods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.prod{display:flex;flex-direction:column;gap:10px;background:#ffffff0d;border:1px solid #ffffff22;border-radius:20px;padding:24px;text-decoration:none;color:#aab4cf;transition:background .2s,border-color .2s}
-.prod:hover{background:#ffffff16;border-color:var(--orange)}
-.prod h3{font-size:22px}.prod p{font-size:15px}
-.prod span{margin-top:auto;padding-top:6px;font-weight:700;color:var(--orange)}
-@media(max-width:560px){.prods{grid-template-columns:1fr}}
+.prods{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.prod{display:flex;flex-direction:column;gap:8px;background:#ffffff0b;border:1px solid #ffffff1f;border-radius:18px;padding:20px;text-decoration:none;color:#aab4cf;transition:background .2s,border-color .2s,transform .2s}
+.prod:hover{background:#ffffff14;border-color:#ffffff55;transform:translateY(-3px)}
+.prod.own{background:#f26a1b14;border-color:var(--orange)}
+.prod h3{font-size:19px}.prod p{font-size:14px;line-height:1.5}
+.tagb{font-style:normal;font-size:12px;font-weight:600;color:#8e99b8}
+.prod.own .tagb{color:var(--orange)}
+.prod span{margin-top:auto;padding-top:4px;font-weight:700;font-size:14px;color:#fff}
+.prod.own span{color:var(--orange)}
+.soft .head{position:relative}
+@media(max-width:1100px){.prods{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.prods{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:440px){.prods{grid-template-columns:1fr}}
 @media(max-width:900px){.sgrid{grid-template-columns:1fr}}
 </style>
 <section class="band soft" id="software"><div class="wrap">
-<div class="sgrid">
-<div><h2><span class="kick">Official software distributor</span>Software we <em>represent</em></h2>
-<p class="lede">We supply, set up and support two platforms built for building owners, property managers and contractors.</p></div>
-<div class="prods">
-<a class="prod" href="https://scannlog.com" target="_blank" rel="noopener"><h3>ScanNLog</h3><p>QR proof of work for any site or asset. Workers scan a code to log who came, when, where and whether the job was done, with photos.</p><span>scannlog.com →</span></a>
-<a class="prod" href="https://doorinfo.ca" target="_blank" rel="noopener"><h3>DoorInfo</h3><p>A permanent digital record for every door in a building. Technicians scan a QR tag to see its history and log inspections, repairs and photos.</p><span>doorinfo.ca →</span></a>
-</div></div>
+<div class="head"><h2><span class="kick">Construction software</span>Software we <em>represent and support</em></h2>
+<p class="lede">We're the official distributor of ScanNLog and DoorInfo, and we set up, train teams on and support leading open-source tools for drawing, BIM, mapping and scheduling.</p></div>
+<div class="prods"><a class="prod" href="https://www.freecad.org" target="_blank" rel="noopener"><em class="tagb">Open source</em><h3>FreeCAD</h3><p>Open-source parametric 3D CAD with BIM tools for building design.</p><span>freecad.org →</span></a><a class="prod own" href="https://scannlog.com" target="_blank" rel="noopener"><em class="tagb">Official distributor</em><h3>ScanNLog</h3><p>QR proof of work: scan a code to log who came, when, where and whether the job was done.</p><span>scannlog.com →</span></a><a class="prod" href="https://www.openproject.org" target="_blank" rel="noopener"><em class="tagb">Open source</em><h3>OpenProject</h3><p>Project management with schedules, tasks, budgets and team collaboration.</p><span>openproject.org →</span></a><a class="prod" href="https://bonsaibim.org" target="_blank" rel="noopener"><em class="tagb">Open source</em><h3>Bonsai</h3><p>Native IFC BIM authoring built on Blender, formerly BlenderBIM.</p><span>bonsaibim.org →</span></a><a class="prod" href="https://qgis.org" target="_blank" rel="noopener"><em class="tagb">Open source</em><h3>QGIS</h3><p>GIS mapping for site planning, surveys and layouts.</p><span>qgis.org →</span></a><a class="prod" href="https://www.projectlibre.com" target="_blank" rel="noopener"><em class="tagb">Open source</em><h3>ProjectLibre</h3><p>Gantt scheduling and critical path, an alternative to Microsoft Project.</p><span>projectlibre.com →</span></a><a class="prod" href="https://speckle.systems" target="_blank" rel="noopener"><em class="tagb">Open source</em><h3>Speckle</h3><p>Share and coordinate BIM and CAD models across teams and tools.</p><span>speckle.systems →</span></a><a class="prod" href="https://librecad.org" target="_blank" rel="noopener"><em class="tagb">Open source</em><h3>LibreCAD</h3><p>Lightweight 2D CAD for floor plans and drawings, with DXF support.</p><span>librecad.org →</span></a><a class="prod own" href="https://doorinfo.ca" target="_blank" rel="noopener"><em class="tagb">Official distributor</em><h3>DoorInfo</h3><p>A permanent digital record for every door, with QR tags for inspections and repairs.</p><span>doorinfo.ca →</span></a><a class="prod" href="https://www.sweethome3d.com" target="_blank" rel="noopener"><em class="tagb">Open source</em><h3>Sweet Home 3D</h3><p>Quick interior and renovation layouts with a live 3D view.</p><span>sweethome3d.com →</span></a></div>
 </div></section>
 
 <style>
